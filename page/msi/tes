@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MSI Product</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f5f5f5;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:#111;
+    color:white;
+    padding:18px 40px;
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* PRODUCT */
+
+.product{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+    background:white;
+    border-radius:25px;
+    padding:40px;
+    display:flex;
+    gap:50px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* IMAGE */
+
+.product-image{
+    flex:1;
+    text-align:center;
+}
+
+.product-image img{
+    width:100%;
+    max-width:500px;
+    transition:0.3s;
+}
+
+.product-image img:hover{
+    transform:scale(1.05);
+}
+
+/* INFO */
+
+.product-info{
+    flex:1;
+}
+
+.product-info h1{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.price{
+    color:orangered;
+    font-size:40px;
+    font-weight:bold;
+    margin-bottom:25px;
+}
+
+.spec{
+    font-size:20px;
+    line-height:2;
+    color:#333;
+}
+
+.buy{
+    margin-top:35px;
+}
+
+.buy button{
+    padding:15px 35px;
+    border:none;
+    border-radius:12px;
+    background:orange;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.buy button:hover{
+    background:#ff6600;
+    transform:translateY(-3px);
+}
+.cart-btn{
+    padding:15px 35px;
+    border:none;
+    border-radius:12px;
+    background:orange;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.cart-btn:hover{
+    background:#ff6600;
+    transform:translateY(-3px);
+}
+</style>
+</head>
+<body>
+
+<div class="navbar">
+    SA Laptop
+</div>
+
+<div class="product">
+
+    <div class="product-image">
+        <img src="https://tkcustomcomputer.com/assets/uploads/2f9d773aa675a10884cc129aaa514363.jpg">
+    </div>
+
+    <div class="product-info">
+
+        <h1>MSI Cyborg 15</h1>
+
+        <div class="price">
+           $69.00
+        </div>
+
+        <div class="spec">
+         JD Power Award ---Highest in customer satisfaction for wireless routers 2017 and 2019
+Wi-Fi 6 Router:<br> Archer AX10 comes equipped with latest wireless technology WiFi6 featuring OFDMA 1024-QAM, <br>drastically increasing the speed and efficiency of the entire network.<br>
+Next-gen Dual Band router – 300 Mbps on 2. 4 GHz (802. 11n) plus 1201 Mbps on 5 GHz (802. 11ax)<br>
+Connect more devices than ever before Wi-Fi 6 technology simultaneously communicates more data to more devices using OFDMA and MU-MIMO while reducing lag dramatically<br>
+Triple-core processing the 1. 5 GHz tri-core processor ensures communications between your router and all connected devices are smooth and Buffer-Free<br>
+More coverage with less interference achieve the strongest most reliable Wi-Fi coverage with Archer AX10 As it focuses signal strength to your devices using Beamforming technology.<br>
+Backward compatible Archer AX10 supports all previous 802. 11 standards and all Wi-Fi devices<br>
+Works with all internet service providers, such as AT&T, Verizon, Xfinity, Spectrum, RCN, Cox, CenturyLink, Frontier, etc.( a modem is required for most internet service providers)<br>
+
+        </div>
+
+        <div class="buy">
+          <button class="addtocart.html" onclick="addToCart()">
+    Add To Cart
+</button>
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+function addToCart(){
+
+    alert("Added To Cart");
+
+    window.location.href = "addtocart.html";
+
+}
+
+</script>
+</body>
+</html>
